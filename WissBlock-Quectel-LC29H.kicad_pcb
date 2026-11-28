@@ -1602,7 +1602,7 @@
 		(path "/dc3b2e9f-c0c6-492d-b59a-c38935a7be7b")
 		(sheetname "/")
 		(sheetfile "WissBlock-Quectel-LC29H.kicad_sch")
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
 			(end 0 0.7)
@@ -2580,7 +2580,7 @@
 		(path "/a442be80-6185-4c79-a564-0ac4fd2cef19")
 		(sheetname "/")
 		(sheetfile "WissBlock-Quectel-LC29H.kicad_sch")
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
 			(end 0 0.7)
@@ -2880,7 +2880,7 @@
 		(path "/2674fadf-c6fe-47c7-a2b8-292a26090a4b")
 		(sheetname "/")
 		(sheetfile "WissBlock-Quectel-LC29H.kicad_sch")
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(fp_line
 			(start -0.107836 -0.36)
 			(end 0.107836 -0.36)
@@ -4303,7 +4303,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_Coaxial"
+		(property "Value" "U.FL-R-SMT-1(10)"
 			(at 0.475 3.2 0)
 			(layer "F.Fab")
 			(uuid "9e2b7d6f-4aa6-4907-8d83-66fddf305e28")
@@ -5362,7 +5362,7 @@
 		(path "/6341a64b-d781-4f21-85df-ca91a7f28b4d")
 		(sheetname "/")
 		(sheetfile "WissBlock-Quectel-LC29H.kicad_sch")
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(fp_line
 			(start -0.107836 0.36)
 			(end 0.107836 0.36)
@@ -8901,7 +8901,7 @@
 		(path "/06d669c0-7219-4acc-bb7e-bd1f585f6064")
 		(sheetname "/")
 		(sheetfile "WissBlock-Quectel-LC29H.kicad_sch")
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(fp_line
 			(start -2.2 -2.4)
 			(end -2.2 -2.4)

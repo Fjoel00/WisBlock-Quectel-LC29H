@@ -1,14 +1,27 @@
-# KiCad lock, backup, and local cache files
+# KiCad temporary, lock, backup, and local cache files
 *.lck
 ~*.lck
 *-backups/
 .mcp-backups/
 _autosave-*
 *.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
 *.000
 *.bck
 fp-info-cache
+sym-info-cache
 *.kicad_prl
+*_drc_violations.json
 
 # HQDFM local analysis cache
 HQDMF/analysis-cache-v23/
+
+# OS and editor temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.swp
+*~
