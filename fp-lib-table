@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "WissBlock-Quectel-LC29H")(type "KiCad")(uri "${KIPRJMOD}/Librerias/Footprints")(options "")(descr ""))
+)

@@ -1,0 +1,14 @@
+# KiCad lock, backup, and local cache files
+*.lck
+~*.lck
+*-backups/
+.mcp-backups/
+_autosave-*
+*.bak
+*.000
+*.bck
+fp-info-cache
+*.kicad_prl
+
+# HQDFM local analysis cache
+HQDMF/analysis-cache-v23/
